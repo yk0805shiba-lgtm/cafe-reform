@@ -42,6 +42,24 @@
     "all_day": false,
     "category": "festival",
     "confidence": 0.85,
+    "content_hash": "36e395c80e2c4464",
+    "description": "新宿で江戸時代以前から脈々と受け継がれている染職人による感謝祭！",
+    "ends_at": "2026-11-29T20:00:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6717.html",
+    "source_id": "新宿観光振興協会",
+    "starts_at": "2026-11-28T11:00:00+09:00",
+    "status": "confirmed",
+    "title": "染職人の感謝祭",
+    "uid": "c6e36c8063851eaa@market-intelligence"
+  },
+  {
+    "address": "東京都新宿区",
+    "all_day": false,
+    "category": "festival",
+    "confidence": 0.85,
     "content_hash": "d1cf1a04c0a67c90",
     "description": "SOMPO美術館開館50周年を記念した特別な落語会！",
     "ends_at": "2026-11-29T20:00:00+09:00",
