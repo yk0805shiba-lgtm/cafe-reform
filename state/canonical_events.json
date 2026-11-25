@@ -1,23 +1,5 @@
 [
   {
-    "address": "東京都新宿区",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.85,
-    "content_hash": "a54ec7f37c470a23",
-    "description": "おいしい！たのしい！東京周遊フェス「TOKYO周穫祭2026」。当協会が出展します！",
-    "ends_at": "2026-11-22T20:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6778.html",
-    "source_id": "新宿観光振興協会",
-    "starts_at": "2026-11-21T11:00:00+09:00",
-    "status": "confirmed",
-    "title": "TOKYO周穫祭2026",
-    "uid": "805a001d9e65debf@market-intelligence"
-  },
-  {
     "address": "東京都新宿区新宿6-14-1",
     "all_day": false,
     "category": "culture",
@@ -54,6 +36,24 @@
     "status": "confirmed",
     "title": "染職人の感謝祭",
     "uid": "c6e36c8063851eaa@market-intelligence"
+  },
+  {
+    "address": "東京都新宿区",
+    "all_day": false,
+    "category": "festival",
+    "confidence": 0.85,
+    "content_hash": "dac3baf0a0d09c94",
+    "description": "ぬり絵キャンドルが冬の夜を温かく幻想的に彩る、参加型イベント！",
+    "ends_at": "2026-11-29T20:00:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6777.html",
+    "source_id": "新宿観光振興協会",
+    "starts_at": "2026-11-28T11:00:00+09:00",
+    "status": "confirmed",
+    "title": "Candle Night 2026 @ Shinjuku Central Park －創って、灯して、特別な夜が始まる－",
+    "uid": "e5f9118862ea618d@market-intelligence"
   },
   {
     "address": "東京都新宿区",
