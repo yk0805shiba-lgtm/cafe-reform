@@ -4,80 +4,6 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "4fd4b4d6b070c191",
-    "ends_at": "2026-11-26T21:30:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-11-26T18:30:00+09:00",
-    "status": "confirmed",
-    "title": "The 13th BALLET TRADITION",
-    "uid": "e6dbe8f54befc948@market-intelligence",
-    "venue_name": "新宿文化センター 大ホール"
-  },
-  {
-    "address": "東京都新宿区",
-    "all_day": false,
-    "category": "festival",
-    "confidence": 0.85,
-    "content_hash": "36e395c80e2c4464",
-    "description": "新宿で江戸時代以前から脈々と受け継がれている染職人による感謝祭！",
-    "ends_at": "2026-11-29T20:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6717.html",
-    "source_id": "新宿観光振興協会",
-    "starts_at": "2026-11-28T11:00:00+09:00",
-    "status": "confirmed",
-    "title": "染職人の感謝祭",
-    "uid": "c6e36c8063851eaa@market-intelligence"
-  },
-  {
-    "address": "東京都新宿区",
-    "all_day": false,
-    "category": "festival",
-    "confidence": 0.85,
-    "content_hash": "dac3baf0a0d09c94",
-    "description": "ぬり絵キャンドルが冬の夜を温かく幻想的に彩る、参加型イベント！",
-    "ends_at": "2026-11-29T20:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6777.html",
-    "source_id": "新宿観光振興協会",
-    "starts_at": "2026-11-28T11:00:00+09:00",
-    "status": "confirmed",
-    "title": "Candle Night 2026 @ Shinjuku Central Park －創って、灯して、特別な夜が始まる－",
-    "uid": "e5f9118862ea618d@market-intelligence"
-  },
-  {
-    "address": "東京都新宿区",
-    "all_day": false,
-    "category": "festival",
-    "confidence": 0.85,
-    "content_hash": "d1cf1a04c0a67c90",
-    "description": "SOMPO美術館開館50周年を記念した特別な落語会！",
-    "ends_at": "2026-11-29T20:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "official_url": "https://www.kanko-shinjuku.jp/event/history/article_6574.html",
-    "source_id": "新宿観光振興協会",
-    "starts_at": "2026-11-29T11:00:00+09:00",
-    "status": "confirmed",
-    "title": "開館50周年記念「SOMPO美術館×東京モード学園 落語会」",
-    "uid": "39e86486d20ea621@market-intelligence"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
     "content_hash": "a98cdfe92c4e0d50",
     "ends_at": "2026-12-01T17:00:00+09:00",
     "languages": [
@@ -314,6 +240,26 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
+    "content_hash": "86a830c1e8a6d32a",
+    "ends_at": "2026-12-28T21:30:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2026-12-28T18:30:00+09:00",
+    "status": "confirmed",
+    "title": "東京大学フィロムジカ交響楽団 第65回定期演奏会",
+    "uid": "af06bbc3e89cd8b6@market-intelligence",
+    "venue_name": "新宿文化センター 大ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
     "content_hash": "aee0ffafb3355639",
     "ends_at": "2026-12-28T22:00:00+09:00",
     "languages": [
@@ -327,6 +273,66 @@
     "status": "confirmed",
     "title": "Klangkosmos〜2台ピアノで贈るイヤーエンドコンサート〜 Duo Musizieren",
     "uid": "997bbd1af73480a1@market-intelligence",
+    "venue_name": "新宿文化センター 小ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
+    "content_hash": "024f0d8b98486381",
+    "ends_at": "2027-01-10T16:00:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2027-01-10T13:00:00+09:00",
+    "status": "confirmed",
+    "title": "はじめての演劇ワークショップ～見出す新たな私、新宿と～",
+    "uid": "9459316d2e86d8dd@market-intelligence",
+    "venue_name": "新宿文化センター 小ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
+    "content_hash": "5fb646ec1d32a76d",
+    "ends_at": "2027-01-22T17:00:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2027-01-22T14:00:00+09:00",
+    "status": "confirmed",
+    "title": "新春名作狂言の会",
+    "uid": "7390ef9eefa21e37@market-intelligence",
+    "venue_name": "新宿文化センター 大ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
+    "content_hash": "72d59c7d921a2be3",
+    "ends_at": "2027-01-31T13:40:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2027-01-31T10:40:00+09:00",
+    "status": "confirmed",
+    "title": "0歳からの・はじめてのオーケストラ ニューイヤースペシャルコンサート",
+    "uid": "d54cf8a923069d15@market-intelligence",
     "venue_name": "新宿文化センター 小ホール"
   }
 ]
