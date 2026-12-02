@@ -4,26 +4,6 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "a98cdfe92c4e0d50",
-    "ends_at": "2026-12-01T17:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-12-01T14:00:00+09:00",
-    "status": "confirmed",
-    "title": "ワンコインコンサート ～いろは ni もくご 楽しい木菅五重奏～ ※未就学児入場不可",
-    "uid": "c9e619902df804ac@market-intelligence",
-    "venue_name": "新宿文化センター 大ホール"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
     "content_hash": "2fa58554afbb6187",
     "ends_at": "2026-12-02T21:30:00+09:00",
     "languages": [
@@ -124,8 +104,8 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "d571f9f54c505ad0",
-    "ends_at": "2026-12-13T17:00:00+09:00",
+    "content_hash": "a8a20ac0f494c186",
+    "ends_at": "2026-12-13T17:30:00+09:00",
     "languages": [
       "ja"
     ],
@@ -133,7 +113,7 @@
     "longitude": 139.7044,
     "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
     "source_id": "新宿文化センター",
-    "starts_at": "2026-12-13T14:00:00+09:00",
+    "starts_at": "2026-12-13T14:30:00+09:00",
     "status": "confirmed",
     "title": "はじめてのおんがくかい クリスマスコンサート",
     "uid": "c9f87d7c59799acc@market-intelligence",
@@ -144,8 +124,8 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "0d890131efb93117",
-    "ends_at": "2026-12-19T17:00:00+09:00",
+    "content_hash": "3ebdc455d5c3875a",
+    "ends_at": "2026-12-19T16:30:00+09:00",
     "languages": [
       "ja"
     ],
@@ -153,7 +133,7 @@
     "longitude": 139.7044,
     "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
     "source_id": "新宿文化センター",
-    "starts_at": "2026-12-19T14:00:00+09:00",
+    "starts_at": "2026-12-19T13:30:00+09:00",
     "status": "confirmed",
     "title": "【共催】キーウ・クラシック・バレエ",
     "uid": "00ec92131504dc24@market-intelligence",
@@ -202,8 +182,8 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "1b9a732a3ace2ded",
-    "ends_at": "2026-12-25T18:00:00+09:00",
+    "content_hash": "3be2667d4de3be7b",
+    "ends_at": "2026-12-25T22:00:00+09:00",
     "languages": [
       "ja"
     ],
@@ -211,7 +191,7 @@
     "longitude": 139.7044,
     "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
     "source_id": "新宿文化センター",
-    "starts_at": "2026-12-25T15:00:00+09:00",
+    "starts_at": "2026-12-25T19:00:00+09:00",
     "status": "confirmed",
     "title": "小林研一郎 新宿区名誉区民顕彰記念コンサート ベートーヴェン「交響曲第九番」",
     "uid": "804797d4e362d53e@market-intelligence",
@@ -300,8 +280,8 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "5fb646ec1d32a76d",
-    "ends_at": "2027-01-22T17:00:00+09:00",
+    "content_hash": "309f8dabc4fbc817",
+    "ends_at": "2027-01-22T22:00:00+09:00",
     "languages": [
       "ja"
     ],
@@ -309,7 +289,7 @@
     "longitude": 139.7044,
     "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
     "source_id": "新宿文化センター",
-    "starts_at": "2027-01-22T14:00:00+09:00",
+    "starts_at": "2027-01-22T19:00:00+09:00",
     "status": "confirmed",
     "title": "新春名作狂言の会",
     "uid": "7390ef9eefa21e37@market-intelligence",
