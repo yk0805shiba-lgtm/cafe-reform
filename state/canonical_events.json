@@ -24,26 +24,6 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "dcb000ba3f31c6af",
-    "ends_at": "2026-12-05T18:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-12-05T15:00:00+09:00",
-    "status": "confirmed",
-    "title": "加藤麻衣子オルガンコンサート",
-    "uid": "93165b4a2eb1ebe1@market-intelligence",
-    "venue_name": "新宿文化センター 大ホール"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
     "content_hash": "47971fd0e3fe656b",
     "ends_at": "2026-12-06T13:00:00+09:00",
     "languages": [
