@@ -4,26 +4,6 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "47971fd0e3fe656b",
-    "ends_at": "2026-12-06T13:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-12-06T10:00:00+09:00",
-    "status": "confirmed",
-    "title": "第35回 AA中央地区 オープンスピーカーズミーティング「AAと私—中央地区40周年—」",
-    "uid": "f7d2efa2e1b5ba67@market-intelligence",
-    "venue_name": "新宿文化センター 小ホール"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
     "content_hash": "70153ed78af73fed",
     "ends_at": "2026-12-12T17:00:00+09:00",
     "languages": [
@@ -142,7 +122,7 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "3be2667d4de3be7b",
+    "content_hash": "c1be37f2ad9d58c6",
     "ends_at": "2026-12-25T22:00:00+09:00",
     "languages": [
       "ja"
@@ -153,8 +133,8 @@
     "source_id": "新宿文化センター",
     "starts_at": "2026-12-25T19:00:00+09:00",
     "status": "confirmed",
-    "title": "小林研一郎 新宿区名誉区民顕彰記念コンサート ベートーヴェン「交響曲第九番」",
-    "uid": "804797d4e362d53e@market-intelligence",
+    "title": "【完売御礼！】小林研一郎 新宿区名誉区民顕彰記念コンサート ベートーヴェン「交響曲第九番」",
+    "uid": "99fe9c3a18288c9c@market-intelligence",
     "venue_name": "新宿文化センター 大ホール"
   },
   {
