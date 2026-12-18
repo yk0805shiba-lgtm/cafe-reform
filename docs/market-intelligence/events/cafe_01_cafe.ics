@@ -7,7 +7,7 @@ BEGIN:VEVENT
 SUMMARY:★★★★ 新宿交響楽団 第72回定期演奏会
 DTSTART;TZID=Asia/Tokyo:20261212T140000
 DTEND;TZID=Asia/Tokyo:20261212T170000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:0387ae88a3584c4e@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -17,7 +17,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -27,7 +27,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_494a6f69
+X-SOURCE-EVIDENCE-IDS:ev_f4519a59
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -36,7 +36,7 @@ SUMMARY:★★★★ 第61回 新堀ギターキャンドルコンサー
  ト
 DTSTART;TZID=Asia/Tokyo:20261213T140000
 DTEND;TZID=Asia/Tokyo:20261213T170000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:55977142fa33aad4@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -46,7 +46,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -56,7 +56,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_83747072
+X-SOURCE-EVIDENCE-IDS:ev_c5b64086
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:★★★★ 【共催】キーウ・クラシック・バレエ
 DTSTART;TZID=Asia/Tokyo:20261219T133000
 DTEND;TZID=Asia/Tokyo:20261219T163000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:00ec92131504dc24@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -74,7 +74,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -84,7 +84,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_a447d320
+X-SOURCE-EVIDENCE-IDS:ev_ade44949
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -93,7 +93,7 @@ SUMMARY:★★★★ 第５回韓日青少年親善絵画コンクール
  優秀作品展示
 DTSTART;TZID=Asia/Tokyo:20261220T113000
 DTEND;TZID=Asia/Tokyo:20261220T143000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:a32e8a9b4b69f6de@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -103,7 +103,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 展示室 東京都新宿区新宿6-14-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
 X-BUSINESS-UNIT:cafe
@@ -112,7 +112,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_6a712426
+X-SOURCE-EVIDENCE-IDS:ev_1a969b46
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -121,7 +121,7 @@ SUMMARY:★★★★ はじめての演劇ワークショップ～見出
  す新たな私、新宿と～
 DTSTART;TZID=Asia/Tokyo:20270110T130000
 DTEND;TZID=Asia/Tokyo:20270110T160000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:9459316d2e86d8dd@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -131,7 +131,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -141,7 +141,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_97c1341c
+X-SOURCE-EVIDENCE-IDS:ev_a7810e5c
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -150,7 +150,7 @@ SUMMARY:★★★★ 0歳からの・はじめてのオーケストラ ニ
  ューイヤースペシャルコンサート
 DTSTART;TZID=Asia/Tokyo:20270131T104000
 DTEND;TZID=Asia/Tokyo:20270131T134000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:d54cf8a923069d15@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -160,7 +160,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -170,7 +170,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_8932458e
+X-SOURCE-EVIDENCE-IDS:ev_675f04e9
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -180,7 +180,7 @@ SUMMARY:★★★ 【完売御礼！】小林研一郎 新宿区名誉区
  」
 DTSTART;TZID=Asia/Tokyo:20261225T190000
 DTEND;TZID=Asia/Tokyo:20261225T220000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:99fe9c3a18288c9c@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -190,7 +190,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\n注意: 需要増加は予測であり
  保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -200,7 +200,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity
-X-SOURCE-EVIDENCE-IDS:ev_43c0678a
+X-SOURCE-EVIDENCE-IDS:ev_ce0d5e28
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -209,7 +209,7 @@ SUMMARY:★★★ ひとりTPDプロデュース東京パフォーマン
  スドール [THE THEATER LIVE]
 DTSTART;TZID=Asia/Tokyo:20261226T110000
 DTEND;TZID=Asia/Tokyo:20261226T200000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:3fe146f1f1af6d15@market-intelligence
 SEQUENCE:0
 CATEGORIES:festival
@@ -219,7 +219,7 @@ DESCRIPTION:伝説のグループが、ハナミチ東京歌舞伎町劇
  unknown:+0\, category_festival:+2\, weekend:+1\nSignals: pre_event_walk_in
  \, during_event_walk_in\, daytime_peak_possible\n注意: 需要増加は
  予測であり保証ではありません。
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:東京都新宿区
 URL:https://www.kanko-shinjuku.jp/event/history/article_6837.html
 X-BUSINESS-UNIT:cafe
@@ -227,7 +227,7 @@ X-IMPACT-REASONS:distance_unknown:+0,category_festival:+2,weekend:+1
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,daytime_peak_
  possible
-X-SOURCE-EVIDENCE-IDS:ev_b4fb335a
+X-SOURCE-EVIDENCE-IDS:ev_a8261592
 X-SOURCE-ID:新宿観光振興協会
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -236,7 +236,7 @@ SUMMARY:★★★ 東京大学フィロムジカ交響楽団 第65回定
  期演奏会
 DTSTART;TZID=Asia/Tokyo:20261228T183000
 DTEND;TZID=Asia/Tokyo:20261228T213000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:af06bbc3e89cd8b6@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -246,7 +246,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\n注意: 需要増加は予測であり
  保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -256,7 +256,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity
-X-SOURCE-EVIDENCE-IDS:ev_70f454c8
+X-SOURCE-EVIDENCE-IDS:ev_01809951
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -265,7 +265,7 @@ SUMMARY:★★★ Klangkosmos〜2台ピアノで贈るイヤーエンド
  コンサート〜 Duo Musizieren
 DTSTART;TZID=Asia/Tokyo:20261228T190000
 DTEND;TZID=Asia/Tokyo:20261228T220000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:997bbd1af73480a1@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -275,7 +275,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\n注意: 需要増加は予測であり
  保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -285,7 +285,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity
-X-SOURCE-EVIDENCE-IDS:ev_c9f45140
+X-SOURCE-EVIDENCE-IDS:ev_a339cf03
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -295,7 +295,7 @@ SUMMARY:★★★ ワンコインコンサートワンコインコンサ
  界～ ※4歳未満入場不可
 DTSTART;TZID=Asia/Tokyo:20270118T140000
 DTEND;TZID=Asia/Tokyo:20270118T170000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:b3add9e4c62858c2@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -305,7 +305,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\, daytime_peak_possible\n注意: 需要
  増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -315,7 +315,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity,daytime_peak_possible
-X-SOURCE-EVIDENCE-IDS:ev_13601ce3
+X-SOURCE-EVIDENCE-IDS:ev_985b6000
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -323,7 +323,7 @@ BEGIN:VEVENT
 SUMMARY:★★★ 新春名作狂言の会
 DTSTART;TZID=Asia/Tokyo:20270122T190000
 DTEND;TZID=Asia/Tokyo:20270122T220000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:7390ef9eefa21e37@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -333,7 +333,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\n注意: 需要増加は予測であり
  保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -343,7 +343,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity
-X-SOURCE-EVIDENCE-IDS:ev_01d09c26
+X-SOURCE-EVIDENCE-IDS:ev_9f793990
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -352,7 +352,7 @@ SUMMARY:★★★ ブラジル・ラテン音楽週間！GANGA ZUMBA結成
  20周年記念コンサート
 DTSTART;TZID=Asia/Tokyo:20270125T183000
 DTEND;TZID=Asia/Tokyo:20270125T213000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:a08b6dd7707cab33@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -362,7 +362,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  nt_walk_in\, takeout_opportunity\n注意: 需要増加は予測であり
  保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -372,7 +372,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,takeout_oppor
  tunity
-X-SOURCE-EVIDENCE-IDS:ev_dd249556
+X-SOURCE-EVIDENCE-IDS:ev_64694e7c
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:cafe_01
 END:VEVENT
@@ -381,7 +381,7 @@ SUMMARY:★★ ストーリーコンサート®「わたしたちのクリ
  スマス」
 DTSTART;TZID=Asia/Tokyo:20261225T110000
 DTEND;TZID=Asia/Tokyo:20261225T200000
-DTSTAMP:20261217T014438Z
+DTSTAMP:20261218T002103Z
 UID:4ca154088a55e96d@market-intelligence
 SEQUENCE:0
 CATEGORIES:festival
@@ -391,7 +391,7 @@ DESCRIPTION:アカペラと朗読でお届けする珠玉のクリスマ
  nown:+0\, category_festival:+2\, weekday:+0\nSignals: pre_event_walk_in\, 
  during_event_walk_in\, daytime_peak_possible\n注意: 需要増加は予
  測であり保証ではありません。
-LAST-MODIFIED:20261217T014438Z
+LAST-MODIFIED:20261218T002103Z
 LOCATION:東京都新宿区
 URL:https://www.kanko-shinjuku.jp/event/history/article_6689.html
 X-BUSINESS-UNIT:cafe
@@ -399,7 +399,7 @@ X-IMPACT-REASONS:distance_unknown:+0,category_festival:+2,weekday:+0
 X-IMPACT-SCORE:2
 X-OPERATIONAL-SIGNALS:pre_event_walk_in,during_event_walk_in,daytime_peak_
  possible
-X-SOURCE-EVIDENCE-IDS:ev_11124c5c
+X-SOURCE-EVIDENCE-IDS:ev_6e95b536
 X-SOURCE-ID:新宿観光振興協会
 X-STORE-ID:cafe_01
 END:VEVENT
