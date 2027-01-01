@@ -4,46 +4,6 @@
     "all_day": false,
     "category": "culture",
     "confidence": 0.9,
-    "content_hash": "86a830c1e8a6d32a",
-    "ends_at": "2026-12-28T21:30:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-12-28T18:30:00+09:00",
-    "status": "confirmed",
-    "title": "東京大学フィロムジカ交響楽団 第65回定期演奏会",
-    "uid": "af06bbc3e89cd8b6@market-intelligence",
-    "venue_name": "新宿文化センター 大ホール"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
-    "content_hash": "aee0ffafb3355639",
-    "ends_at": "2026-12-28T22:00:00+09:00",
-    "languages": [
-      "ja"
-    ],
-    "latitude": 35.6918,
-    "longitude": 139.7044,
-    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
-    "source_id": "新宿文化センター",
-    "starts_at": "2026-12-28T19:00:00+09:00",
-    "status": "confirmed",
-    "title": "Klangkosmos〜2台ピアノで贈るイヤーエンドコンサート〜 Duo Musizieren",
-    "uid": "997bbd1af73480a1@market-intelligence",
-    "venue_name": "新宿文化センター 小ホール"
-  },
-  {
-    "address": "東京都新宿区新宿6-14-1",
-    "all_day": false,
-    "category": "culture",
-    "confidence": 0.9,
     "content_hash": "024f0d8b98486381",
     "ends_at": "2027-01-10T16:00:00+09:00",
     "languages": [
@@ -138,5 +98,45 @@
     "title": "0歳からの・はじめてのオーケストラ ニューイヤースペシャルコンサート",
     "uid": "d54cf8a923069d15@market-intelligence",
     "venue_name": "新宿文化センター 小ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
+    "content_hash": "bc916a7468f17dbb",
+    "ends_at": "2027-02-23T19:30:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2027-02-23T16:30:00+09:00",
+    "status": "confirmed",
+    "title": "【完売御礼】新宿オペレッタ劇場34『ヨハン・シュトラウスⅡ「ジプシー男爵」』",
+    "uid": "b034f3d8177b1899@market-intelligence",
+    "venue_name": "新宿文化センター 小ホール"
+  },
+  {
+    "address": "東京都新宿区新宿6-14-1",
+    "all_day": false,
+    "category": "culture",
+    "confidence": 0.9,
+    "content_hash": "c621cc9805719aa2",
+    "ends_at": "2027-02-28T17:00:00+09:00",
+    "languages": [
+      "ja"
+    ],
+    "latitude": 35.6918,
+    "longitude": 139.7044,
+    "official_url": "https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/",
+    "source_id": "新宿文化センター",
+    "starts_at": "2027-02-28T14:00:00+09:00",
+    "status": "confirmed",
+    "title": "第43回 障害者のためのふれあいコンサート",
+    "uid": "3b03cc295d4995af@market-intelligence",
+    "venue_name": "新宿文化センター 大ホール"
   }
 ]
