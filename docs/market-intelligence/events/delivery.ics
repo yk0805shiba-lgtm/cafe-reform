@@ -8,7 +8,7 @@ SUMMARY:★★★★ はじめての演劇ワークショップ～見出
  す新たな私、新宿と～
 DTSTART;TZID=Asia/Tokyo:20270110T130000
 DTEND;TZID=Asia/Tokyo:20270110T160000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:9459316d2e86d8dd@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -17,7 +17,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
   category_culture:+1\, weekend:+1\nSignals: delivery_area_overlap\n注意:
   需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -26,7 +26,7 @@ X-DISTANCE-M:629
 X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:delivery_area_overlap
-X-SOURCE-EVIDENCE-IDS:ev_064acf10
+X-SOURCE-EVIDENCE-IDS:ev_5e5cb41f
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -35,7 +35,7 @@ SUMMARY:★★★★ 0歳からの・はじめてのオーケストラ ニ
  ューイヤースペシャルコンサート
 DTSTART;TZID=Asia/Tokyo:20270131T104000
 DTEND;TZID=Asia/Tokyo:20270131T134000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:d54cf8a923069d15@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -44,7 +44,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
   category_culture:+1\, weekend:+1\nSignals: delivery_area_overlap\n注意:
   需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -53,7 +53,7 @@ X-DISTANCE-M:629
 X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:delivery_area_overlap
-X-SOURCE-EVIDENCE-IDS:ev_484c268e
+X-SOURCE-EVIDENCE-IDS:ev_be729a2c
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -62,7 +62,7 @@ SUMMARY:★★★★ 第43回 障害者のためのふれあいコンサ
  ート
 DTSTART;TZID=Asia/Tokyo:20270228T140000
 DTEND;TZID=Asia/Tokyo:20270228T170000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:3b03cc295d4995af@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -71,7 +71,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
   category_culture:+1\, weekend:+1\nSignals: delivery_area_overlap\n注意:
   需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -80,7 +80,7 @@ X-DISTANCE-M:629
 X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekend:+1
 X-IMPACT-SCORE:4
 X-OPERATIONAL-SIGNALS:delivery_area_overlap
-X-SOURCE-EVIDENCE-IDS:ev_a03eb1bd
+X-SOURCE-EVIDENCE-IDS:ev_03fc5f97
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -90,7 +90,7 @@ SUMMARY:★★★ ワンコインコンサートワンコインコンサ
  界～ ※4歳未満入場不可
 DTSTART;TZID=Asia/Tokyo:20270118T140000
 DTEND;TZID=Asia/Tokyo:20270118T170000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:b3add9e4c62858c2@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -99,7 +99,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
   category_culture:+1\, weekday:+0\nSignals: delivery_area_overlap\n注意:
   需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -108,7 +108,7 @@ X-DISTANCE-M:629
 X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:delivery_area_overlap
-X-SOURCE-EVIDENCE-IDS:ev_3ae38e3f
+X-SOURCE-EVIDENCE-IDS:ev_e66cfe8d
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -116,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:★★★ 新春名作狂言の会
 DTSTART;TZID=Asia/Tokyo:20270122T190000
 DTEND;TZID=Asia/Tokyo:20270122T220000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:7390ef9eefa21e37@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -126,7 +126,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  g_peak_possible\, late_event_end\, post_event_delivery_possible\n注意: 
  需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -136,7 +136,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:delivery_area_overlap,evening_peak_possible,late_eve
  nt_end,post_event_delivery_possible
-X-SOURCE-EVIDENCE-IDS:ev_57ef7bd3
+X-SOURCE-EVIDENCE-IDS:ev_07b95f9f
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -145,7 +145,7 @@ SUMMARY:★★★ ブラジル・ラテン音楽週間！GANGA ZUMBA結成
  20周年記念コンサート
 DTSTART;TZID=Asia/Tokyo:20270125T183000
 DTEND;TZID=Asia/Tokyo:20270125T213000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:a08b6dd7707cab33@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -155,7 +155,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  g_peak_possible\, late_event_end\, post_event_delivery_possible\n注意: 
  需要増加は予測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 大ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -165,7 +165,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:delivery_area_overlap,evening_peak_possible,late_eve
  nt_end,post_event_delivery_possible
-X-SOURCE-EVIDENCE-IDS:ev_b4aa8879
+X-SOURCE-EVIDENCE-IDS:ev_798aefc5
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
@@ -174,7 +174,7 @@ SUMMARY:★★★ 【完売御礼】新宿オペレッタ劇場34『ヨハ
  ン・シュトラウスⅡ「ジプシー男爵」』
 DTSTART;TZID=Asia/Tokyo:20270223T163000
 DTEND;TZID=Asia/Tokyo:20270223T193000
-DTSTAMP:20270101T015042Z
+DTSTAMP:20270102T015310Z
 UID:b034f3d8177b1899@market-intelligence
 SEQUENCE:0
 CATEGORIES:culture
@@ -184,7 +184,7 @@ DESCRIPTION:情報源: 新宿文化センター\nURL: https://www.regasu-s
  g_peak_possible\, post_event_delivery_possible\n注意: 需要増加は予
  測であり保証ではありません。
 GEO:35.6918;139.7044
-LAST-MODIFIED:20270101T015042Z
+LAST-MODIFIED:20270102T015310Z
 LOCATION:新宿文化センター 小ホール 東京都新宿区新宿6-1
  4-1
 URL:https://www.regasu-shinjuku.or.jp/bunka-center/event-calendar/
@@ -194,7 +194,7 @@ X-IMPACT-REASONS:distance_lt_1000m:+2,category_culture:+1,weekday:+0
 X-IMPACT-SCORE:3
 X-OPERATIONAL-SIGNALS:delivery_area_overlap,evening_peak_possible,post_eve
  nt_delivery_possible
-X-SOURCE-EVIDENCE-IDS:ev_93ef22f8
+X-SOURCE-EVIDENCE-IDS:ev_e581bd0d
 X-SOURCE-ID:新宿文化センター
 X-STORE-ID:delivery_01
 END:VEVENT
